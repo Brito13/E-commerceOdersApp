@@ -1,12 +1,105 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\raidi\\OneDrive\\Documentos\\E-commerceOdersApp\\e-CommerceOdersApp\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D5F62A-54AD-FB59-F6CD-20A8002311EE}|e-CommerceOdersApp\\e-CommerceOdersApp.csproj|c:\\users\\raidi\\onedrive\\documentos\\e-commerceodersapp\\e-commerceodersapp\\e-commerceodersapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D5F62A-54AD-FB59-F6CD-20A8002311EE}|e-CommerceOdersApp\\e-CommerceOdersApp.csproj|solutionrelative:e-commerceodersapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D5F62A-54AD-FB59-F6CD-20A8002311EE}|e-CommerceOdersApp\\e-CommerceOdersApp.csproj|c:\\users\\raidi\\onedrive\\documentos\\e-commerceodersapp\\e-commerceodersapp\\e-commerceodersapp\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D5F62A-54AD-FB59-F6CD-20A8002311EE}|e-CommerceOdersApp\\e-CommerceOdersApp.csproj|solutionrelative:e-commerceodersapp\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D5F62A-54AD-FB59-F6CD-20A8002311EE}|e-CommerceOdersApp\\e-CommerceOdersApp.csproj|c:\\users\\raidi\\onedrive\\documentos\\e-commerceodersapp\\e-commerceodersapp\\e-commerceodersapp\\controllers\\oderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D5F62A-54AD-FB59-F6CD-20A8002311EE}|e-CommerceOdersApp\\e-CommerceOdersApp.csproj|solutionrelative:e-commerceodersapp\\controllers\\oderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D5F62A-54AD-FB59-F6CD-20A8002311EE}|e-CommerceOdersApp\\e-CommerceOdersApp.csproj|c:\\users\\raidi\\onedrive\\documentos\\e-commerceodersapp\\e-commerceodersapp\\e-commerceodersapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D5F62A-54AD-FB59-F6CD-20A8002311EE}|e-CommerceOdersApp\\e-CommerceOdersApp.csproj|solutionrelative:e-commerceodersapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D5F62A-54AD-FB59-F6CD-20A8002311EE}|e-CommerceOdersApp\\e-CommerceOdersApp.csproj|c:\\users\\raidi\\onedrive\\documentos\\e-commerceodersapp\\e-commerceodersapp\\e-commerceodersapp\\custommodelvalidator\\dateordervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D5F62A-54AD-FB59-F6CD-20A8002311EE}|e-CommerceOdersApp\\e-CommerceOdersApp.csproj|solutionrelative:e-commerceodersapp\\custommodelvalidator\\dateordervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DateOrderValidator.cs",
+              "DocumentMoniker": "C:\\Users\\raidi\\OneDrive\\Documentos\\E-commerceOdersApp\\e-CommerceOdersApp\\e-CommerceOdersApp\\CustomModelValidator\\DateOrderValidator.cs",
+              "RelativeDocumentMoniker": "e-CommerceOdersApp\\CustomModelValidator\\DateOrderValidator.cs",
+              "ToolTip": "C:\\Users\\raidi\\OneDrive\\Documentos\\E-commerceOdersApp\\e-CommerceOdersApp\\e-CommerceOdersApp\\CustomModelValidator\\DateOrderValidator.cs",
+              "RelativeToolTip": "e-CommerceOdersApp\\CustomModelValidator\\DateOrderValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:00:29.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\raidi\\OneDrive\\Documentos\\E-commerceOdersApp\\e-CommerceOdersApp\\e-CommerceOdersApp\\Program.cs",
+              "RelativeDocumentMoniker": "e-CommerceOdersApp\\Program.cs",
+              "ToolTip": "C:\\Users\\raidi\\OneDrive\\Documentos\\E-commerceOdersApp\\e-CommerceOdersApp\\e-CommerceOdersApp\\Program.cs",
+              "RelativeToolTip": "e-CommerceOdersApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:37:51.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OdersController.cs",
+              "DocumentMoniker": "C:\\Users\\raidi\\OneDrive\\Documentos\\E-commerceOdersApp\\e-CommerceOdersApp\\e-CommerceOdersApp\\Controllers\\OdersController.cs",
+              "RelativeDocumentMoniker": "e-CommerceOdersApp\\Controllers\\OdersController.cs",
+              "ToolTip": "C:\\Users\\raidi\\OneDrive\\Documentos\\E-commerceOdersApp\\e-CommerceOdersApp\\e-CommerceOdersApp\\Controllers\\OdersController.cs",
+              "RelativeToolTip": "e-CommerceOdersApp\\Controllers\\OdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:37:42.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\raidi\\OneDrive\\Documentos\\E-commerceOdersApp\\e-CommerceOdersApp\\e-CommerceOdersApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "e-CommerceOdersApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\raidi\\OneDrive\\Documentos\\E-commerceOdersApp\\e-CommerceOdersApp\\e-CommerceOdersApp\\Models\\Product.cs",
+              "RelativeToolTip": "e-CommerceOdersApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:35:06.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\raidi\\OneDrive\\Documentos\\E-commerceOdersApp\\e-CommerceOdersApp\\e-CommerceOdersApp\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "e-CommerceOdersApp\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\raidi\\OneDrive\\Documentos\\E-commerceOdersApp\\e-CommerceOdersApp\\e-CommerceOdersApp\\Models\\Order.cs",
+              "RelativeToolTip": "e-CommerceOdersApp\\Models\\Order.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:33:13.121Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
