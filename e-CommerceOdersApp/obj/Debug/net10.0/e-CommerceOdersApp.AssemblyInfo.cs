@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("e-CommerceOdersApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5120d6759fa320a6b0c6ca5623bef6b3b26a2c72")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+80011bdf810914b026bfb43a5edf93b0148a99c6")]
 [assembly: System.Reflection.AssemblyProductAttribute("e-CommerceOdersApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("e-CommerceOdersApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

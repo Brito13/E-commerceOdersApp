@@ -1,14 +1,15 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using e_CommerceOdersApp.Models;
+using System.ComponentModel.DataAnnotations;
 
 namespace e_CommerceOdersApp.CustomModelValidator
 {
     public class DateOrderValidator : ValidationAttribute
     {
-        private DateOnly? _minimunDate;
+        private DateTime? _minimunDate;
         public DateOrderValidator(int year,int month,int day)
         {
 
-            this._minimunDate = new DateOnly(year,month,day);
+            this._minimunDate = new DateTime(year,month,day);
         }
 
         protected override ValidationResult? IsValid(object? value, ValidationContext validationContext)
@@ -16,14 +17,14 @@ namespace e_CommerceOdersApp.CustomModelValidator
             
             if (value != null)
             {
-                DateOnly oderDate = (DateOnly)value;
-                if (_minimunDate >= oderDate)
+                DateTime orderDate = (DateTime)value;
+                if (_minimunDate >= orderDate)
                 {
                     if (ErrorMessage != null )
                     {
-                        return new ValidationResult(string.Format("The order date can not be grether than ", _minimunDate));
+                        return new ValidationResult(FormatErrorMessage(validationContext.DisplayName));
                     }
-                    return new ValidationResult(ErrorMessage);
+                    return new ValidationResult(string.Format("The order date can not be less than ", _minimunDate));
                 }
             }
             else
